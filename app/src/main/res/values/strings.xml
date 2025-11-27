@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">PZ8ChernyavskoileonidPR23101</string>
+    <string name="time">10:09</string>
+    <string name="name">CookBook</string>
+    <string name="next">Next</string>
+    <string name="borscht">Борщ</string>
+    <string name="cesar">Цезарь</string>
+    <string name="puncake">Блинчики</string>
+    <string name="milkshake">Мол. коктейл</string>
+    <string name="spagetti">Спагетти</string>
+    <string name="description">Описание:</string>
+    <string name="description_text1">Говядина на косточке - 500г.</string>
+    <string name="description_text2">Капуста - 400г</string>
+    <string name="description_text3">3-4 картофелины</string>
+    <string name="description_text4">1 морковь</string>
+    <string name="description_text5">1 большая луковица</string>
+    <string name="description_text6">3-4 зуба чеснока</string>
+    <string name="description_text7">2 вкусных сладких свеклы. Можно предварительно попробовать. Безвкусная свекла будет просто бесполезно</string>
+    <string name="description_text8">2-3 ст.л. томатной пасты. Можно использовать и нормальные, свежие помидоры, или помидоры в собственном соку. Я пользуюсь обычно именно ими.</string>
+</resources>
